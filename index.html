@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>3D 空间个人作品美术馆 · Malcoam Shi</title>
+<meta name="description" content="用 Three.js 搭建的极简现代 3D 美术馆，陈列 Malcoam 的 8 个线上作品。" />
+<link rel="icon" href="data:," />
+</head>
+<body>
+<div id="app">
+  <canvas id="scene" aria-label="3D 美术馆展厅，可用 WASD 漫游、点击地面前往、点击展台查看详情"></canvas>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">3D 空间作品美术馆</span></div>
+    <nav class="exhibit-nav" id="nav" aria-label="展品导航"></nav>
+    <div class="tools">
+      <button id="muteBtn" class="icon-btn" type="button" aria-pressed="false" aria-label="静音"></button>
+      <button id="themeBtn" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="切换昼夜展厅灯光：当前美术馆暖光">
+        <span class="track"><span class="knob"><svg class="pix sun" viewBox="0 0 15 15" aria-hidden="true"></svg><svg class="pix moon" viewBox="0 0 15 15" aria-hidden="true"></svg></span></span>
+      </button>
+    </div>
+  </header>
+  <div id="tip" class="tip" role="status" hidden><strong id="tipName"></strong><span>点击查看详情</span></div>
+  <aside id="card" class="card" hidden aria-labelledby="cardTitle" role="dialog">
+    <button id="cardClose" class="card-close" type="button" aria-label="关闭详情">×</button>
+    <p class="card-idx" id="cardIdx"></p>
+    <h2 id="cardTitle"></h2>
+    <p class="card-en" id="cardEn"></p>
+    <ul class="card-hl" id="cardHl"></ul>
+    <div class="card-tags" id="cardTags"></div>
+    <a id="cardLink" class="card-link" href="#" target="_blank" rel="noopener noreferrer">在新标签打开线上站点 ↗</a>
+    <p class="card-host" id="cardHost"></p>
+    <div class="card-nav"><button id="cardPrev" type="button">← 上一个展台</button><button id="cardNext" type="button">下一个展台 →</button></div>
+  </aside>
+  <div class="hint" id="hint"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="loader" class="loader" role="status"><span>展厅加载中…</span></div>
+  <div id="nogl" class="nogl" hidden>
+    <h1>你的浏览器暂时无法显示 3D 展厅</h1>
+    <p>需要支持 WebGL 的浏览器。你仍可以直接访问下面 8 个线上作品：</p>
+    <ul id="noglList"></ul>
+  </div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

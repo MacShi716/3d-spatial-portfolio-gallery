@@ -1,0 +1,62 @@
+PASS 桌面：HTTP 200 — 200
+PASS 桌面暖光：.glb 资产加载 3/3 — 3/3
+PASS 桌面暖光：WebGL 画布非黑屏非空白 — 非黑像素 1，亮度均值 189.3，标准差 33
+PASS 调试钩子只读
+PASS 桌面暖光：0 横向溢出 — scrollWidth 1280 / clientWidth 1280
+PASS 桌面暖光：文本对比度 ≥ 4.5:1 — 11 个文本元素，最低 16.74:1（SPAN.brand-text '3D 空间作品美术馆'）
+PASS 桌面暖光：触控热区 ≥ 24px — 最小边 32px
+PASS 导航飞镜 → chrono-3d-atelier — 相机 (-3.846,0.735)，位移 9.13，像素差 33.08
+PASS 导航飞镜 → seen-camera-prototype — 相机 (3.846,-7.265)，位移 11.10，像素差 24.95
+PASS 导航高亮当前项
+PASS 飞镜触发底座光环与聚光反馈 — ring 0.781，聚光 98.8
+PASS 卡片 8 个展品线上链接 href 准确且 target=_blank — chrono-3d-atelier→https://chrono-3d-atelier.vercel.app/；aether-acoustics-3d→https://aether-acoustics-3d.vercel.app/；3d-arch-lighting-studio→https://macshi716.github.io/3d-arch-lighting-studio/；core-system-spec-3d→https://core-system-spec-3d.vercel.app/；seen-camera-prototype→https://macshi716.github.io/seen-camera-prototype/；mirror-system-demo→https://macshi716.github.io/mirror-system-demo/；anti-addiction-focus-web→https://macshi716.github.io/anti-addiction-focus-web/；fiverr-web-portfolio-hub→https://fiverr-web-portfolio-hub.vercel.app/
+PASS 上一个展台切换 — fiverr-web-portfolio-hub
+PASS 下一个展台切换（循环） — chrono-3d-atelier
+PASS 桌面暖光+卡片：0 横向溢出 — scrollWidth 1280 / clientWidth 1280
+PASS 桌面暖光+卡片：文本对比度 ≥ 4.5:1 — 26 个文本元素，最低 6.79:1（A.card-link '在新标签打开线上站点 ↗'）
+PASS 桌面暖光+卡片：触控热区 ≥ 24px — 最小边 32px
+PASS 关闭卡片
+PASS WASD 键盘漫游（W/D） — z 9→6.9，x 0→0.879，像素差 16.09
+PASS R 复位全景 — {"x":0,"y":2.25,"z":9,"yaw":0,"pitch":-0.12}
+PASS 点击地面漫游：落点光环 + 相机移动 — 光环 0→1（活动 1），相机位移 4.09
+PASS 悬停展台：状态/微浮/聚光/光环/名牌/指针 — hovered=chrono-3d-atelier，微浮 0.016→0.26，聚光 38→98.8，光环 0.298→0.784，名牌「Chrono 腕表工坊」，cursor=pointer
+PASS 点击展台：聚焦并弹出信息卡片 — selected=chrono-3d-atelier
+PASS 昼夜切换 → 暗黑赛博展厅 — 背景 #f3efe8→#05060b，半球光 1.35→0.28，聚光色 #ffd9a0→#9fefff，像素亮度 200.7→38.8（差 163.87），Toast「已切换：暗黑赛博展厅」
+PASS 桌面赛博+卡片：0 横向溢出 — scrollWidth 1280 / clientWidth 1280
+PASS 桌面赛博+卡片：文本对比度 ≥ 4.5:1 — 26 个文本元素，最低 10.61:1（P.card-idx '展台 01 / 08'）
+PASS 桌面赛博+卡片：触控热区 ≥ 24px — 最小边 32px
+PASS Esc 关闭卡片
+PASS 桌面赛博：.glb 资产加载 3/3 — 3/3
+PASS 桌面赛博：WebGL 画布非黑屏非空白 — 非黑像素 0.575，亮度均值 20.3，标准差 18.9
+PASS 桌面赛博：0 横向溢出 — scrollWidth 1280 / clientWidth 1280
+PASS 桌面赛博：文本对比度 ≥ 4.5:1 — 11 个文本元素，最低 14.01:1（BUTTON. '全景'）
+PASS 桌面赛博：触控热区 ≥ 24px — 最小边 32px
+PASS 静音开关切换 — muted false→true→false，aria-pressed=true
+PASS 切回美术馆暖光 — #f3efe8
+PASS 手机：HTTP 200 — 200
+PASS 手机暖光：.glb 资产加载 3/3 — 3/3
+PASS 手机暖光：WebGL 画布非黑屏非空白 — 非黑像素 1，亮度均值 198.3，标准差 32.4
+PASS 手机暖光：0 横向溢出 — scrollWidth 390 / clientWidth 390
+PASS 手机暖光：文本对比度 ≥ 4.5:1 — 11 个文本元素，最低 16.74:1（SPAN.brand-text '3D 空间作品美术馆'）
+PASS 手机暖光：触控热区 ≥ 24px — 最小边 32px
+PASS 手机导航飞镜 + 卡片 — 3d-arch-lighting-studio
+PASS 手机暖光+卡片：0 横向溢出 — scrollWidth 390 / clientWidth 390
+PASS 手机暖光+卡片：文本对比度 ≥ 4.5:1 — 26 个文本元素，最低 6.79:1（A.card-link '在新标签打开线上站点 ↗'）
+PASS 手机暖光+卡片：触控热区 ≥ 24px — 最小边 32px
+PASS 手机赛博+卡片：0 横向溢出 — scrollWidth 390 / clientWidth 390
+PASS 手机赛博+卡片：文本对比度 ≥ 4.5:1 — 27 个文本元素，最低 10.61:1（P.card-idx '展台 03 / 08'）
+PASS 手机赛博+卡片：触控热区 ≥ 24px — 最小边 32px
+PASS 手机赛博：.glb 资产加载 3/3 — 3/3
+PASS 手机赛博：WebGL 画布非黑屏非空白 — 非黑像素 0.717，亮度均值 22.4，标准差 18
+PASS 手机赛博：0 横向溢出 — scrollWidth 390 / clientWidth 390
+PASS 手机赛博：文本对比度 ≥ 4.5:1 — 11 个文本元素，最低 14.01:1（BUTTON. '全景'）
+PASS 手机赛博：触控热区 ≥ 24px — 最小边 32px
+PASS 减弱动态：HTTP 200 — 200
+PASS prefers-reduced-motion：飞镜快速完成且无报错 — reducedMotion=true，微浮 0.093
+PASS 减弱动态下昼夜即时切换 — modeT=1
+PASS 无WebGL：HTTP 200 — 200
+PASS 无 WebGL 优雅降级（不白屏、列出 8 个链接） — 降级面板 true，链接 8
+PASS 全程 0 外部请求 — 0
+PASS 全程 0 请求失败 — 0
+PASS 全程 0 console error / 0 pageerror — 0
+TOTAL 61/61

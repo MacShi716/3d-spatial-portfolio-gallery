@@ -1,0 +1,19 @@
+{
+  "name": "3d-spatial-portfolio-gallery",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "qa": "node qa/e2e.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1",
+    "vite": "^8.4.2"
+  }
+}

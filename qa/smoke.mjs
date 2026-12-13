@@ -1,0 +1,16 @@
+import { chromium } from "playwright";
+const exe = process.env.HOME + "/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome";
+const b = await chromium.launch({ executablePath: exe, args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
+const p = await b.newPage({ viewport: { width: 1280, height: 800 } });
+const errs = []; p.on("console", (m) => m.type() === "error" && errs.push(m.text())); p.on("pageerror", (e) => errs.push(String(e)));
+await p.goto("http://127.0.0.1:4391/");
+await p.waitForFunction(() => window.__GALLERY_DEBUG__?.state().ready, null, { timeout: 60000 });
+await p.waitForTimeout(2500);
+const t0 = Date.now(); const f0 = await p.evaluate(() => __GALLERY_DEBUG__.state().frames); await p.waitForTimeout(3000); const f1 = await p.evaluate(() => __GALLERY_DEBUG__.state().frames);
+console.log("fps", ((f1 - f0) / 3).toFixed(1));
+await p.screenshot({ path: "qa/shots/_smoke_day.png" });
+await p.click("#themeBtn"); await p.waitForTimeout(2500); await p.screenshot({ path: "qa/shots/_smoke_night.png" });
+await p.click("#nav button[data-idx='0']"); await p.waitForTimeout(3000); await p.screenshot({ path: "qa/shots/_smoke_focus.png" });
+console.log(JSON.stringify(await p.evaluate(() => { const s = __GALLERY_DEBUG__.state(); return { cam: s.camera, glb: s.glbLoaded, mode: s.mode, sel: s.selected }; })));
+console.log("errs", errs);
+await b.close();

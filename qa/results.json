@@ -1,0 +1,432 @@
+{
+  "when": "2026-12-13T06:45:00.903Z",
+  "pass": 61,
+  "total": 61,
+  "results": [
+    {
+      "name": "桌面：HTTP 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "桌面暖光：.glb 资产加载 3/3",
+      "ok": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "桌面暖光：WebGL 画布非黑屏非空白",
+      "ok": true,
+      "detail": "非黑像素 1，亮度均值 189.3，标准差 33"
+    },
+    {
+      "name": "调试钩子只读",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "桌面暖光：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 1280 / clientWidth 1280"
+    },
+    {
+      "name": "桌面暖光：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "11 个文本元素，最低 16.74:1（SPAN.brand-text '3D 空间作品美术馆'）"
+    },
+    {
+      "name": "桌面暖光：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "导航飞镜 → chrono-3d-atelier",
+      "ok": true,
+      "detail": "相机 (-3.846,0.735)，位移 9.13，像素差 33.08"
+    },
+    {
+      "name": "导航飞镜 → seen-camera-prototype",
+      "ok": true,
+      "detail": "相机 (3.846,-7.265)，位移 11.10，像素差 24.95"
+    },
+    {
+      "name": "导航高亮当前项",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "飞镜触发底座光环与聚光反馈",
+      "ok": true,
+      "detail": "ring 0.781，聚光 98.8"
+    },
+    {
+      "name": "卡片 8 个展品线上链接 href 准确且 target=_blank",
+      "ok": true,
+      "detail": "chrono-3d-atelier→https://chrono-3d-atelier.vercel.app/；aether-acoustics-3d→https://aether-acoustics-3d.vercel.app/；3d-arch-lighting-studio→https://macshi716.github.io/3d-arch-lighting-studio/；core-system-spec-3d→https://core-system-spec-3d.vercel.app/；seen-camera-prototype→https://macshi716.github.io/seen-camera-prototype/；mirror-system-demo→https://macshi716.github.io/mirror-system-demo/；anti-addiction-focus-web→https://macshi716.github.io/anti-addiction-focus-web/；fiverr-web-portfolio-hub→https://fiverr-web-portfolio-hub.vercel.app/"
+    },
+    {
+      "name": "上一个展台切换",
+      "ok": true,
+      "detail": "fiverr-web-portfolio-hub"
+    },
+    {
+      "name": "下一个展台切换（循环）",
+      "ok": true,
+      "detail": "chrono-3d-atelier"
+    },
+    {
+      "name": "桌面暖光+卡片：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 1280 / clientWidth 1280"
+    },
+    {
+      "name": "桌面暖光+卡片：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "26 个文本元素，最低 6.79:1（A.card-link '在新标签打开线上站点 ↗'）"
+    },
+    {
+      "name": "桌面暖光+卡片：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "关闭卡片",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WASD 键盘漫游（W/D）",
+      "ok": true,
+      "detail": "z 9→6.9，x 0→0.879，像素差 16.09"
+    },
+    {
+      "name": "R 复位全景",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":2.25,\"z\":9,\"yaw\":0,\"pitch\":-0.12}"
+    },
+    {
+      "name": "点击地面漫游：落点光环 + 相机移动",
+      "ok": true,
+      "detail": "光环 0→1（活动 1），相机位移 4.09"
+    },
+    {
+      "name": "悬停展台：状态/微浮/聚光/光环/名牌/指针",
+      "ok": true,
+      "detail": "hovered=chrono-3d-atelier，微浮 0.016→0.26，聚光 38→98.8，光环 0.298→0.784，名牌「Chrono 腕表工坊」，cursor=pointer"
+    },
+    {
+      "name": "点击展台：聚焦并弹出信息卡片",
+      "ok": true,
+      "detail": "selected=chrono-3d-atelier"
+    },
+    {
+      "name": "昼夜切换 → 暗黑赛博展厅",
+      "ok": true,
+      "detail": "背景 #f3efe8→#05060b，半球光 1.35→0.28，聚光色 #ffd9a0→#9fefff，像素亮度 200.7→38.8（差 163.87），Toast「已切换：暗黑赛博展厅」"
+    },
+    {
+      "name": "桌面赛博+卡片：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 1280 / clientWidth 1280"
+    },
+    {
+      "name": "桌面赛博+卡片：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "26 个文本元素，最低 10.61:1（P.card-idx '展台 01 / 08'）"
+    },
+    {
+      "name": "桌面赛博+卡片：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "Esc 关闭卡片",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "桌面赛博：.glb 资产加载 3/3",
+      "ok": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "桌面赛博：WebGL 画布非黑屏非空白",
+      "ok": true,
+      "detail": "非黑像素 0.575，亮度均值 20.3，标准差 18.9"
+    },
+    {
+      "name": "桌面赛博：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 1280 / clientWidth 1280"
+    },
+    {
+      "name": "桌面赛博：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "11 个文本元素，最低 14.01:1（BUTTON. '全景'）"
+    },
+    {
+      "name": "桌面赛博：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "静音开关切换",
+      "ok": true,
+      "detail": "muted false→true→false，aria-pressed=true"
+    },
+    {
+      "name": "切回美术馆暖光",
+      "ok": true,
+      "detail": "#f3efe8"
+    },
+    {
+      "name": "手机：HTTP 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "手机暖光：.glb 资产加载 3/3",
+      "ok": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "手机暖光：WebGL 画布非黑屏非空白",
+      "ok": true,
+      "detail": "非黑像素 1，亮度均值 198.3，标准差 32.4"
+    },
+    {
+      "name": "手机暖光：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 390 / clientWidth 390"
+    },
+    {
+      "name": "手机暖光：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "11 个文本元素，最低 16.74:1（SPAN.brand-text '3D 空间作品美术馆'）"
+    },
+    {
+      "name": "手机暖光：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "手机导航飞镜 + 卡片",
+      "ok": true,
+      "detail": "3d-arch-lighting-studio"
+    },
+    {
+      "name": "手机暖光+卡片：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 390 / clientWidth 390"
+    },
+    {
+      "name": "手机暖光+卡片：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "26 个文本元素，最低 6.79:1（A.card-link '在新标签打开线上站点 ↗'）"
+    },
+    {
+      "name": "手机暖光+卡片：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "手机赛博+卡片：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 390 / clientWidth 390"
+    },
+    {
+      "name": "手机赛博+卡片：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "27 个文本元素，最低 10.61:1（P.card-idx '展台 03 / 08'）"
+    },
+    {
+      "name": "手机赛博+卡片：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "手机赛博：.glb 资产加载 3/3",
+      "ok": true,
+      "detail": "3/3"
+    },
+    {
+      "name": "手机赛博：WebGL 画布非黑屏非空白",
+      "ok": true,
+      "detail": "非黑像素 0.717，亮度均值 22.4，标准差 18"
+    },
+    {
+      "name": "手机赛博：0 横向溢出",
+      "ok": true,
+      "detail": "scrollWidth 390 / clientWidth 390"
+    },
+    {
+      "name": "手机赛博：文本对比度 ≥ 4.5:1",
+      "ok": true,
+      "detail": "11 个文本元素，最低 14.01:1（BUTTON. '全景'）"
+    },
+    {
+      "name": "手机赛博：触控热区 ≥ 24px",
+      "ok": true,
+      "detail": "最小边 32px"
+    },
+    {
+      "name": "减弱动态：HTTP 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "prefers-reduced-motion：飞镜快速完成且无报错",
+      "ok": true,
+      "detail": "reducedMotion=true，微浮 0.093"
+    },
+    {
+      "name": "减弱动态下昼夜即时切换",
+      "ok": true,
+      "detail": "modeT=1"
+    },
+    {
+      "name": "无WebGL：HTTP 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "无 WebGL 优雅降级（不白屏、列出 8 个链接）",
+      "ok": true,
+      "detail": "降级面板 true，链接 8"
+    },
+    {
+      "name": "全程 0 外部请求",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "全程 0 请求失败",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "全程 0 console error / 0 pageerror",
+      "ok": true,
+      "detail": "0"
+    }
+  ],
+  "metrics": {
+    "桌面暖光": {
+      "textCount": 11,
+      "minContrast": 16.74,
+      "worst": "SPAN.brand-text '3D 空间作品美术馆'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodySW": 1280
+    },
+    "桌面暖光+卡片": {
+      "textCount": 26,
+      "minContrast": 6.79,
+      "worst": "A.card-link '在新标签打开线上站点 ↗'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodySW": 1280
+    },
+    "hover": {
+      "before": {
+        "id": "chrono-3d-atelier",
+        "url": "https://chrono-3d-atelier.vercel.app/",
+        "screen": {
+          "x": 155,
+          "y": 361,
+          "visible": true
+        },
+        "float": 0.016,
+        "spotIntensity": 38,
+        "spotColor": "#ffd9a0",
+        "ring": 0.298,
+        "pulse": 0
+      },
+      "after": {
+        "id": "chrono-3d-atelier",
+        "url": "https://chrono-3d-atelier.vercel.app/",
+        "screen": {
+          "x": 154,
+          "y": 344,
+          "visible": true
+        },
+        "float": 0.26,
+        "spotIntensity": 98.8,
+        "spotColor": "#ffd9a0",
+        "ring": 0.784,
+        "pulse": 0
+      }
+    },
+    "桌面赛博+卡片": {
+      "textCount": 26,
+      "minContrast": 10.61,
+      "worst": "P.card-idx '展台 01 / 08'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodySW": 1280
+    },
+    "桌面赛博": {
+      "textCount": 11,
+      "minContrast": 14.01,
+      "worst": "BUTTON. '全景'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodySW": 1280
+    },
+    "手机暖光": {
+      "textCount": 11,
+      "minContrast": 16.74,
+      "worst": "SPAN.brand-text '3D 空间作品美术馆'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodySW": 390
+    },
+    "手机暖光+卡片": {
+      "textCount": 26,
+      "minContrast": 6.79,
+      "worst": "A.card-link '在新标签打开线上站点 ↗'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodySW": 390
+    },
+    "手机赛博+卡片": {
+      "textCount": 27,
+      "minContrast": 10.61,
+      "worst": "P.card-idx '展台 03 / 08'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodySW": 390
+    },
+    "手机赛博": {
+      "textCount": 11,
+      "minContrast": 14.01,
+      "worst": "BUTTON. '全景'",
+      "fails": [],
+      "minTarget": 32,
+      "smallTargets": [],
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodySW": 390
+    }
+  }
+}
